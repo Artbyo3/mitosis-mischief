@@ -1,0 +1,1121 @@
+delta_r,gamma,e_mut,s,seed,fate,resolved_step,size_300,size_750,size_1000,size_1250,size_1500,peak_mutant_count,size_3000,size_5000,stability_fate
+0.5,0.85,0.02,0.0,10001,escapes,327,396,513,513,513,513,513,0,0,escapes
+0.5,0.85,0.02,0.0,10002,escapes,260,512,512,512,512,512,512,0,0,escapes
+0.5,0.85,0.02,0.0,10003,escapes,272,516,516,516,516,516,516,0,0,escapes
+0.5,0.85,0.02,0.0,10004,escapes,292,513,513,513,513,513,513,0,0,escapes
+0.5,0.85,0.02,0.0,10005,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.0,10006,escapes,247,514,514,514,514,514,514,0,0,escapes
+0.5,0.85,0.02,0.0,10007,escapes,319,442,514,514,514,514,514,0,0,escapes
+0.5,0.85,0.02,0.0,10008,eliminated,18,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.02,0.0,10009,escapes,240,515,515,515,515,515,515,0,0,escapes
+0.5,0.85,0.02,0.0,10010,escapes,277,512,512,512,512,512,512,0,0,escapes
+0.5,0.85,0.02,0.0,10011,escapes,313,477,514,514,514,514,514,0,0,escapes
+0.5,0.85,0.02,0.0,10012,eliminated,23,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.02,0.0,10013,escapes,296,512,512,512,512,512,512,0,0,escapes
+0.5,0.85,0.02,0.0,10014,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.0,10015,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.0,10016,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.0,10017,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.0,10018,escapes,252,514,514,514,514,514,514,0,0,escapes
+0.5,0.85,0.02,0.0,10019,escapes,277,517,517,517,517,517,517,0,0,escapes
+0.5,0.85,0.02,0.0,10020,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.01,10001,escapes,260,513,513,513,513,513,513,0,0,escapes
+0.5,0.85,0.02,0.01,10002,escapes,196,513,513,513,513,513,513,0,0,escapes
+0.5,0.85,0.02,0.01,10003,escapes,283,522,522,522,522,522,522,0,0,escapes
+0.5,0.85,0.02,0.01,10004,eliminated,10,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.01,10005,escapes,234,515,515,515,515,515,515,0,0,escapes
+0.5,0.85,0.02,0.01,10006,eliminated,20,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.01,10007,eliminated,14,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.01,10008,escapes,263,512,512,512,512,512,512,0,0,escapes
+0.5,0.85,0.02,0.01,10009,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.01,10010,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.01,10011,eliminated,21,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.01,10012,escapes,231,516,516,516,516,516,516,0,0,escapes
+0.5,0.85,0.02,0.01,10013,escapes,215,515,515,515,515,515,515,0,0,escapes
+0.5,0.85,0.02,0.01,10014,escapes,223,519,519,519,519,519,519,0,0,escapes
+0.5,0.85,0.02,0.01,10015,escapes,242,517,517,517,517,517,517,0,0,escapes
+0.5,0.85,0.02,0.01,10016,eliminated,15,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.01,10017,escapes,266,513,513,513,513,513,513,0,0,escapes
+0.5,0.85,0.02,0.01,10018,escapes,254,518,518,518,518,518,518,0,0,escapes
+0.5,0.85,0.02,0.01,10019,escapes,267,512,512,512,512,512,512,0,0,escapes
+0.5,0.85,0.02,0.01,10020,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.02,0.03,10001,escapes,181,515,515,515,515,515,515,0,0,escapes
+0.5,0.85,0.02,0.03,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.03,10003,escapes,270,517,517,517,517,517,517,0,0,escapes
+0.5,0.85,0.02,0.03,10004,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.03,10005,escapes,199,517,517,517,517,517,517,0,0,escapes
+0.5,0.85,0.02,0.03,10006,eliminated,17,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.03,10007,escapes,181,520,520,520,520,520,520,0,0,escapes
+0.5,0.85,0.02,0.03,10008,escapes,232,513,513,513,513,513,513,0,0,escapes
+0.5,0.85,0.02,0.03,10009,escapes,223,514,514,514,514,514,514,0,0,escapes
+0.5,0.85,0.02,0.03,10010,escapes,199,523,523,523,523,523,523,0,0,escapes
+0.5,0.85,0.02,0.03,10011,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.03,10012,eliminated,31,0,0,0,0,0,4,0,0,eliminated
+0.5,0.85,0.02,0.03,10013,eliminated,22,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.02,0.03,10014,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.03,10015,eliminated,18,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.02,0.03,10016,escapes,209,512,512,512,512,512,512,0,0,escapes
+0.5,0.85,0.02,0.03,10017,escapes,226,514,514,514,514,514,514,0,0,escapes
+0.5,0.85,0.02,0.03,10018,eliminated,55,0,0,0,0,0,7,0,0,eliminated
+0.5,0.85,0.02,0.03,10019,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.03,10020,escapes,244,514,514,514,514,514,514,0,0,escapes
+0.5,0.85,0.02,0.06,10001,eliminated,7,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.02,0.06,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.06,10003,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.06,10004,eliminated,11,0,0,0,0,0,3,0,0,eliminated
+0.5,0.85,0.02,0.06,10005,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.06,10006,escapes,189,513,513,513,513,513,513,0,0,escapes
+0.5,0.85,0.02,0.06,10007,escapes,189,520,520,520,520,520,520,0,0,escapes
+0.5,0.85,0.02,0.06,10008,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.06,10009,escapes,166,520,520,520,520,520,520,0,0,escapes
+0.5,0.85,0.02,0.06,10010,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.06,10011,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.06,10012,escapes,151,512,512,512,512,512,512,0,0,escapes
+0.5,0.85,0.02,0.06,10013,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.06,10014,escapes,191,519,519,519,519,519,519,0,0,escapes
+0.5,0.85,0.02,0.06,10015,escapes,200,520,520,520,520,520,520,0,0,escapes
+0.5,0.85,0.02,0.06,10016,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.06,10017,escapes,181,513,513,513,513,513,513,0,0,escapes
+0.5,0.85,0.02,0.06,10018,eliminated,8,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.02,0.06,10019,escapes,190,518,518,518,518,518,518,0,0,escapes
+0.5,0.85,0.02,0.06,10020,escapes,177,517,517,517,517,517,517,0,0,escapes
+0.5,0.85,0.02,0.1,10001,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.1,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.1,10003,escapes,143,515,515,515,515,515,515,0,0,escapes
+0.5,0.85,0.02,0.1,10004,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.1,10005,escapes,140,522,522,522,522,522,522,0,0,escapes
+0.5,0.85,0.02,0.1,10006,escapes,152,516,516,516,516,516,516,0,0,escapes
+0.5,0.85,0.02,0.1,10007,eliminated,10,0,0,0,0,0,5,0,0,eliminated
+0.5,0.85,0.02,0.1,10008,escapes,180,517,517,517,517,517,517,0,0,escapes
+0.5,0.85,0.02,0.1,10009,escapes,175,520,520,520,520,520,520,0,0,escapes
+0.5,0.85,0.02,0.1,10010,escapes,114,515,515,515,515,515,515,0,0,escapes
+0.5,0.85,0.02,0.1,10011,escapes,181,512,512,512,512,512,512,0,0,escapes
+0.5,0.85,0.02,0.1,10012,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.1,10013,escapes,128,516,516,516,516,516,516,0,0,escapes
+0.5,0.85,0.02,0.1,10014,escapes,151,534,534,534,534,534,534,0,0,escapes
+0.5,0.85,0.02,0.1,10015,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.1,10016,eliminated,11,0,0,0,0,0,3,0,0,eliminated
+0.5,0.85,0.02,0.1,10017,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.1,10018,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.1,10019,eliminated,2,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.02,0.1,10020,eliminated,5,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.02,0.15,10001,eliminated,5,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.15,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.15,10003,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.15,10004,escapes,120,521,521,521,521,521,521,0,0,escapes
+0.5,0.85,0.02,0.15,10005,escapes,88,522,522,522,522,522,522,0,0,escapes
+0.5,0.85,0.02,0.15,10006,eliminated,6,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.02,0.15,10007,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.15,10008,escapes,92,517,517,517,517,517,517,0,0,escapes
+0.5,0.85,0.02,0.15,10009,escapes,113,513,513,513,513,513,513,0,0,escapes
+0.5,0.85,0.02,0.15,10010,escapes,91,517,517,517,517,517,517,0,0,escapes
+0.5,0.85,0.02,0.15,10011,escapes,120,517,517,517,517,517,517,0,0,escapes
+0.5,0.85,0.02,0.15,10012,escapes,123,527,527,527,527,527,527,0,0,escapes
+0.5,0.85,0.02,0.15,10013,escapes,119,514,514,514,514,514,514,0,0,escapes
+0.5,0.85,0.02,0.15,10014,escapes,128,528,528,528,528,528,528,0,0,escapes
+0.5,0.85,0.02,0.15,10015,escapes,94,524,524,524,524,524,524,0,0,escapes
+0.5,0.85,0.02,0.15,10016,eliminated,8,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.02,0.15,10017,eliminated,6,0,0,0,0,0,3,0,0,eliminated
+0.5,0.85,0.02,0.15,10018,eliminated,6,0,0,0,0,0,3,0,0,eliminated
+0.5,0.85,0.02,0.15,10019,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.15,10020,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.02,0.2,10001,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10002,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10003,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10004,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10005,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10006,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10007,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10008,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10009,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10010,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10011,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10012,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10013,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10014,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10015,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10016,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10017,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10018,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10019,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.02,0.2,10020,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.0,10001,escapes,413,214,513,513,513,513,513,0,0,escapes
+0.5,0.85,0.06,0.0,10002,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.0,10003,eliminated,10,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.0,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.0,10005,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.0,10006,escapes,361,345,524,524,524,524,524,0,0,escapes
+0.5,0.85,0.06,0.0,10007,escapes,328,439,514,514,514,514,514,0,0,escapes
+0.5,0.85,0.06,0.0,10008,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.0,10009,escapes,338,409,516,516,516,516,516,0,0,escapes
+0.5,0.85,0.06,0.0,10010,eliminated,73,0,0,0,0,0,5,0,0,eliminated
+0.5,0.85,0.06,0.0,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.0,10012,eliminated,17,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.0,10013,escapes,371,284,517,517,517,517,517,0,0,escapes
+0.5,0.85,0.06,0.0,10014,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.0,10015,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.0,10016,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.0,10017,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.0,10018,escapes,351,342,512,512,512,512,512,0,0,escapes
+0.5,0.85,0.06,0.0,10019,eliminated,23,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.0,10020,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.01,10001,escapes,302,509,515,515,515,515,515,0,0,escapes
+0.5,0.85,0.06,0.01,10002,escapes,286,520,520,520,520,520,520,0,0,escapes
+0.5,0.85,0.06,0.01,10003,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.01,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.01,10005,escapes,355,325,514,514,514,514,514,0,0,escapes
+0.5,0.85,0.06,0.01,10006,eliminated,20,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.01,10007,eliminated,14,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.01,10008,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.01,10009,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.01,10010,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.01,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.01,10012,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.01,10013,escapes,296,512,512,512,512,512,512,0,0,escapes
+0.5,0.85,0.06,0.01,10014,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.01,10015,escapes,417,194,512,512,512,512,512,0,0,escapes
+0.5,0.85,0.06,0.01,10016,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.01,10017,escapes,334,392,522,522,522,522,522,0,0,escapes
+0.5,0.85,0.06,0.01,10018,eliminated,6,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.01,10019,eliminated,19,0,0,0,0,0,3,0,0,eliminated
+0.5,0.85,0.06,0.01,10020,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.03,10001,eliminated,8,0,0,0,0,0,3,0,0,eliminated
+0.5,0.85,0.06,0.03,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.03,10003,eliminated,15,0,0,0,0,0,3,0,0,eliminated
+0.5,0.85,0.06,0.03,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.03,10005,escapes,305,489,513,513,513,513,513,0,0,escapes
+0.5,0.85,0.06,0.03,10006,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.03,10007,escapes,286,515,515,515,515,515,515,0,0,escapes
+0.5,0.85,0.06,0.03,10008,escapes,324,440,516,516,516,516,516,0,0,escapes
+0.5,0.85,0.06,0.03,10009,eliminated,16,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.03,10010,eliminated,17,0,0,0,0,0,5,0,0,eliminated
+0.5,0.85,0.06,0.03,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.03,10012,escapes,288,512,512,512,512,512,512,0,0,escapes
+0.5,0.85,0.06,0.03,10013,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.03,10014,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.03,10015,eliminated,18,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.03,10016,escapes,301,508,518,518,518,518,518,0,0,escapes
+0.5,0.85,0.06,0.03,10017,escapes,388,207,516,516,516,516,516,0,0,escapes
+0.5,0.85,0.06,0.03,10018,eliminated,6,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.03,10019,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.03,10020,eliminated,26,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.06,10001,eliminated,7,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.06,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.06,10003,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.06,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.06,10005,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.06,10006,eliminated,6,0,0,0,0,0,4,0,0,eliminated
+0.5,0.85,0.06,0.06,10007,eliminated,13,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.06,10008,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.06,10009,escapes,230,518,518,518,518,518,518,0,0,escapes
+0.5,0.85,0.06,0.06,10010,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.06,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.06,10012,eliminated,16,0,0,0,0,0,5,0,0,eliminated
+0.5,0.85,0.06,0.06,10013,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.06,10014,escapes,323,410,517,517,517,517,517,0,0,escapes
+0.5,0.85,0.06,0.06,10015,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.06,10016,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.06,10017,escapes,183,516,516,516,516,516,516,0,0,escapes
+0.5,0.85,0.06,0.06,10018,eliminated,5,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.06,10019,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.06,10020,escapes,211,522,522,522,522,522,522,0,0,escapes
+0.5,0.85,0.06,0.1,10001,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.1,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.1,10003,escapes,196,518,518,518,518,518,518,0,0,escapes
+0.5,0.85,0.06,0.1,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.1,10005,escapes,177,512,512,512,512,512,512,0,0,escapes
+0.5,0.85,0.06,0.1,10006,escapes,166,515,515,515,515,515,515,0,0,escapes
+0.5,0.85,0.06,0.1,10007,eliminated,10,0,0,0,0,0,5,0,0,eliminated
+0.5,0.85,0.06,0.1,10008,eliminated,13,0,0,0,0,0,4,0,0,eliminated
+0.5,0.85,0.06,0.1,10009,escapes,172,517,517,517,517,517,517,0,0,escapes
+0.5,0.85,0.06,0.1,10010,eliminated,5,0,0,0,0,0,4,0,0,eliminated
+0.5,0.85,0.06,0.1,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.1,10012,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.1,10013,escapes,184,512,512,512,512,512,512,0,0,escapes
+0.5,0.85,0.06,0.1,10014,escapes,178,524,524,524,524,524,524,0,0,escapes
+0.5,0.85,0.06,0.1,10015,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.1,10016,eliminated,11,0,0,0,0,0,3,0,0,eliminated
+0.5,0.85,0.06,0.1,10017,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.1,10018,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.1,10019,eliminated,2,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.1,10020,eliminated,5,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.15,10001,eliminated,5,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.15,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.15,10003,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.15,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.15,10005,escapes,137,521,521,521,521,521,521,0,0,escapes
+0.5,0.85,0.06,0.15,10006,eliminated,3,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.15,10007,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.15,10008,escapes,106,527,527,527,527,527,527,0,0,escapes
+0.5,0.85,0.06,0.15,10009,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.15,10010,escapes,103,514,514,514,514,514,514,0,0,escapes
+0.5,0.85,0.06,0.15,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.15,10012,escapes,114,516,516,516,516,516,516,0,0,escapes
+0.5,0.85,0.06,0.15,10013,escapes,167,518,518,518,518,518,518,0,0,escapes
+0.5,0.85,0.06,0.15,10014,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.15,10015,escapes,127,519,519,519,519,519,519,0,0,escapes
+0.5,0.85,0.06,0.15,10016,eliminated,7,0,0,0,0,0,2,0,0,eliminated
+0.5,0.85,0.06,0.15,10017,eliminated,6,0,0,0,0,0,3,0,0,eliminated
+0.5,0.85,0.06,0.15,10018,eliminated,6,0,0,0,0,0,3,0,0,eliminated
+0.5,0.85,0.06,0.15,10019,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.15,10020,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.85,0.06,0.2,10001,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10002,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10003,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10004,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10005,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10006,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10007,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10008,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10009,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10010,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10011,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10012,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10013,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10014,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10015,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10016,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10017,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10018,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10019,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.85,0.06,0.2,10020,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.0,10001,escapes,732,61,512,512,512,512,512,0,0,escapes
+0.5,0.98,0.02,0.0,10002,escapes,774,35,446,513,513,513,513,0,0,escapes
+0.5,0.98,0.02,0.0,10003,eliminated,26,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.0,10004,eliminated,24,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.0,10005,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.0,10006,escapes,631,88,512,512,512,512,512,0,0,escapes
+0.5,0.98,0.02,0.0,10007,eliminated,10,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.0,10008,eliminated,18,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.0,10009,eliminated,15,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.0,10010,eliminated,35,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.0,10011,eliminated,34,0,0,0,0,0,3,0,0,eliminated
+0.5,0.98,0.02,0.0,10012,eliminated,23,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.0,10013,escapes,678,63,512,512,512,512,512,0,0,escapes
+0.5,0.98,0.02,0.0,10014,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.0,10015,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.0,10016,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.0,10017,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.0,10018,escapes,635,101,516,516,516,516,516,0,0,escapes
+0.5,0.98,0.02,0.0,10019,eliminated,24,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.0,10020,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.01,10001,eliminated,37,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.01,10002,escapes,543,160,514,514,514,514,514,0,0,escapes
+0.5,0.98,0.02,0.01,10003,eliminated,116,0,0,0,0,0,9,0,0,eliminated
+0.5,0.98,0.02,0.01,10004,eliminated,10,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.01,10005,escapes,554,124,514,514,514,514,514,0,0,escapes
+0.5,0.98,0.02,0.01,10006,eliminated,20,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.01,10007,eliminated,14,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.01,10008,escapes,422,270,512,512,512,512,512,0,0,escapes
+0.5,0.98,0.02,0.01,10009,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.01,10010,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.01,10011,eliminated,21,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.01,10012,eliminated,40,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.01,10013,eliminated,33,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.01,10014,escapes,467,220,514,514,514,514,514,0,0,escapes
+0.5,0.98,0.02,0.01,10015,escapes,582,72,513,513,513,513,513,0,0,escapes
+0.5,0.98,0.02,0.01,10016,eliminated,15,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.01,10017,escapes,549,87,512,512,512,512,512,0,0,escapes
+0.5,0.98,0.02,0.01,10018,eliminated,43,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.01,10019,escapes,521,166,513,513,513,513,513,0,0,escapes
+0.5,0.98,0.02,0.01,10020,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.03,10001,escapes,377,301,512,512,512,512,512,0,0,escapes
+0.5,0.98,0.02,0.03,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.03,10003,escapes,377,277,523,523,523,523,523,0,0,escapes
+0.5,0.98,0.02,0.03,10004,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.03,10005,escapes,400,237,513,513,513,513,513,0,0,escapes
+0.5,0.98,0.02,0.03,10006,eliminated,17,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.03,10007,eliminated,28,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.03,10008,escapes,341,372,512,512,512,512,512,0,0,escapes
+0.5,0.98,0.02,0.03,10009,eliminated,30,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.03,10010,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.03,10011,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.03,10012,eliminated,19,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.03,10013,eliminated,22,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.03,10014,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.03,10015,eliminated,18,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.03,10016,escapes,432,154,513,513,513,513,513,0,0,escapes
+0.5,0.98,0.02,0.03,10017,escapes,316,466,516,516,516,516,516,0,0,escapes
+0.5,0.98,0.02,0.03,10018,eliminated,41,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.03,10019,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.03,10020,escapes,412,239,519,519,519,519,519,0,0,escapes
+0.5,0.98,0.02,0.06,10001,eliminated,7,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.06,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.06,10003,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.06,10004,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.06,10005,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.06,10006,eliminated,77,0,0,0,0,0,6,0,0,eliminated
+0.5,0.98,0.02,0.06,10007,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.06,10008,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.06,10009,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.06,10010,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.06,10011,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.06,10012,eliminated,14,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.06,10013,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.06,10014,escapes,254,512,512,512,512,512,512,0,0,escapes
+0.5,0.98,0.02,0.06,10015,escapes,247,517,517,517,517,517,517,0,0,escapes
+0.5,0.98,0.02,0.06,10016,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.06,10017,eliminated,47,0,0,0,0,0,5,0,0,eliminated
+0.5,0.98,0.02,0.06,10018,eliminated,8,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.06,10019,escapes,339,341,515,515,515,515,515,0,0,escapes
+0.5,0.98,0.02,0.06,10020,escapes,252,523,523,523,523,523,523,0,0,escapes
+0.5,0.98,0.02,0.1,10001,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.1,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.1,10003,escapes,197,514,514,514,514,514,514,0,0,escapes
+0.5,0.98,0.02,0.1,10004,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.1,10005,escapes,178,518,518,518,518,518,518,0,0,escapes
+0.5,0.98,0.02,0.1,10006,escapes,210,514,514,514,514,514,514,0,0,escapes
+0.5,0.98,0.02,0.1,10007,eliminated,10,0,0,0,0,0,5,0,0,eliminated
+0.5,0.98,0.02,0.1,10008,escapes,215,513,513,513,513,513,513,0,0,escapes
+0.5,0.98,0.02,0.1,10009,escapes,237,514,514,514,514,514,514,0,0,escapes
+0.5,0.98,0.02,0.1,10010,escapes,158,514,514,514,514,514,514,0,0,escapes
+0.5,0.98,0.02,0.1,10011,escapes,158,516,516,516,516,516,516,0,0,escapes
+0.5,0.98,0.02,0.1,10012,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.1,10013,eliminated,18,0,0,0,0,0,4,0,0,eliminated
+0.5,0.98,0.02,0.1,10014,escapes,145,523,523,523,523,523,523,0,0,escapes
+0.5,0.98,0.02,0.1,10015,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.1,10016,eliminated,11,0,0,0,0,0,3,0,0,eliminated
+0.5,0.98,0.02,0.1,10017,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.1,10018,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.1,10019,eliminated,2,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.1,10020,eliminated,5,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.15,10001,eliminated,5,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.15,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.15,10003,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.15,10004,escapes,112,521,521,521,521,521,521,0,0,escapes
+0.5,0.98,0.02,0.15,10005,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.15,10006,eliminated,6,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.15,10007,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.15,10008,escapes,126,533,533,533,533,533,533,0,0,escapes
+0.5,0.98,0.02,0.15,10009,escapes,111,531,531,531,531,531,531,0,0,escapes
+0.5,0.98,0.02,0.15,10010,escapes,122,513,513,513,513,513,513,0,0,escapes
+0.5,0.98,0.02,0.15,10011,escapes,134,513,513,513,513,513,513,0,0,escapes
+0.5,0.98,0.02,0.15,10012,escapes,121,512,512,512,512,512,512,0,0,escapes
+0.5,0.98,0.02,0.15,10013,escapes,131,523,523,523,523,523,523,0,0,escapes
+0.5,0.98,0.02,0.15,10014,eliminated,24,0,0,0,0,0,8,0,0,eliminated
+0.5,0.98,0.02,0.15,10015,escapes,116,512,512,512,512,512,512,0,0,escapes
+0.5,0.98,0.02,0.15,10016,eliminated,8,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.02,0.15,10017,eliminated,6,0,0,0,0,0,3,0,0,eliminated
+0.5,0.98,0.02,0.15,10018,escapes,113,528,528,528,528,528,528,0,0,escapes
+0.5,0.98,0.02,0.15,10019,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.15,10020,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.02,0.2,10001,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10002,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10003,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10004,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10005,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10006,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10007,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10008,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10009,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10010,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10011,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10012,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10013,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10014,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10015,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10016,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10017,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10018,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10019,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.02,0.2,10020,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.0,10001,eliminated,70,0,0,0,0,0,5,0,0,eliminated
+0.5,0.98,0.06,0.0,10002,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.0,10003,eliminated,10,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.0,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.0,10005,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.0,10006,eliminated,67,0,0,0,0,0,6,0,0,eliminated
+0.5,0.98,0.06,0.0,10007,eliminated,10,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.0,10008,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.0,10009,eliminated,15,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.0,10010,eliminated,35,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.0,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.0,10012,eliminated,17,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.0,10013,eliminated,80,0,0,0,0,0,4,0,0,eliminated
+0.5,0.98,0.06,0.0,10014,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.0,10015,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.0,10016,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.0,10017,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.0,10018,eliminated,38,0,0,0,0,0,3,0,0,eliminated
+0.5,0.98,0.06,0.0,10019,eliminated,24,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.0,10020,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.01,10001,escapes,1176,39,189,353,514,514,514,0,0,escapes
+0.5,0.98,0.06,0.01,10002,eliminated,18,0,0,0,0,0,3,0,0,eliminated
+0.5,0.98,0.06,0.01,10003,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.01,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.01,10005,eliminated,36,0,0,0,0,0,3,0,0,eliminated
+0.5,0.98,0.06,0.01,10006,eliminated,20,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.01,10007,eliminated,14,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.01,10008,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.01,10009,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.01,10010,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.01,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.01,10012,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.01,10013,eliminated,33,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.01,10014,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.01,10015,eliminated,38,0,0,0,0,0,4,0,0,eliminated
+0.5,0.98,0.06,0.01,10016,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.01,10017,eliminated,80,0,0,0,0,0,5,0,0,eliminated
+0.5,0.98,0.06,0.01,10018,eliminated,6,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.01,10019,eliminated,40,0,0,0,0,0,3,0,0,eliminated
+0.5,0.98,0.06,0.01,10020,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.03,10001,eliminated,90,0,0,0,0,0,10,0,0,eliminated
+0.5,0.98,0.06,0.03,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.03,10003,escapes,625,78,514,514,514,514,514,0,0,escapes
+0.5,0.98,0.06,0.03,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.03,10005,eliminated,184,0,0,0,0,0,17,0,0,eliminated
+0.5,0.98,0.06,0.03,10006,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.03,10007,eliminated,12,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.03,10008,eliminated,72,0,0,0,0,0,8,0,0,eliminated
+0.5,0.98,0.06,0.03,10009,eliminated,24,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.03,10010,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.03,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.03,10012,eliminated,19,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.03,10013,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.03,10014,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.03,10015,eliminated,18,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.03,10016,eliminated,29,0,0,0,0,0,4,0,0,eliminated
+0.5,0.98,0.06,0.03,10017,escapes,613,116,515,515,515,515,515,0,0,escapes
+0.5,0.98,0.06,0.03,10018,eliminated,6,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.03,10019,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.03,10020,eliminated,26,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.06,10001,eliminated,7,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.06,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.06,10003,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.06,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.06,10005,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.06,10006,eliminated,6,0,0,0,0,0,4,0,0,eliminated
+0.5,0.98,0.06,0.06,10007,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.06,10008,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.06,10009,eliminated,27,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.06,10010,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.06,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.06,10012,eliminated,14,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.06,10013,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.06,10014,eliminated,23,0,0,0,0,0,4,0,0,eliminated
+0.5,0.98,0.06,0.06,10015,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.06,10016,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.06,10017,escapes,371,275,516,516,516,516,516,0,0,escapes
+0.5,0.98,0.06,0.06,10018,eliminated,5,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.06,10019,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.06,10020,escapes,414,173,515,515,515,515,515,0,0,escapes
+0.5,0.98,0.06,0.1,10001,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.1,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.1,10003,escapes,252,514,514,514,514,514,514,0,0,escapes
+0.5,0.98,0.06,0.1,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.1,10005,eliminated,43,0,0,0,0,0,11,0,0,eliminated
+0.5,0.98,0.06,0.1,10006,escapes,265,514,514,514,514,514,514,0,0,escapes
+0.5,0.98,0.06,0.1,10007,eliminated,10,0,0,0,0,0,5,0,0,eliminated
+0.5,0.98,0.06,0.1,10008,eliminated,13,0,0,0,0,0,4,0,0,eliminated
+0.5,0.98,0.06,0.1,10009,escapes,309,473,512,512,512,512,512,0,0,escapes
+0.5,0.98,0.06,0.1,10010,eliminated,5,0,0,0,0,0,4,0,0,eliminated
+0.5,0.98,0.06,0.1,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.1,10012,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.1,10013,eliminated,18,0,0,0,0,0,4,0,0,eliminated
+0.5,0.98,0.06,0.1,10014,escapes,211,512,512,512,512,512,512,0,0,escapes
+0.5,0.98,0.06,0.1,10015,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.1,10016,eliminated,11,0,0,0,0,0,3,0,0,eliminated
+0.5,0.98,0.06,0.1,10017,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.1,10018,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.1,10019,eliminated,2,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.1,10020,eliminated,5,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.15,10001,eliminated,5,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.15,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.15,10003,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.15,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.15,10005,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.15,10006,eliminated,3,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.15,10007,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.15,10008,escapes,117,512,512,512,512,512,512,0,0,escapes
+0.5,0.98,0.06,0.15,10009,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.15,10010,escapes,102,533,533,533,533,533,533,0,0,escapes
+0.5,0.98,0.06,0.15,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.15,10012,escapes,131,517,517,517,517,517,517,0,0,escapes
+0.5,0.98,0.06,0.15,10013,escapes,165,515,515,515,515,515,515,0,0,escapes
+0.5,0.98,0.06,0.15,10014,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.15,10015,escapes,156,533,533,533,533,533,533,0,0,escapes
+0.5,0.98,0.06,0.15,10016,eliminated,7,0,0,0,0,0,2,0,0,eliminated
+0.5,0.98,0.06,0.15,10017,eliminated,6,0,0,0,0,0,3,0,0,eliminated
+0.5,0.98,0.06,0.15,10018,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.15,10019,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.15,10020,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+0.5,0.98,0.06,0.2,10001,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10002,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10003,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10004,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10005,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10006,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10007,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10008,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10009,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10010,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10011,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10012,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10013,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10014,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10015,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10016,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10017,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10018,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10019,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+0.5,0.98,0.06,0.2,10020,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.0,10001,escapes,168,517,517,517,517,517,517,0,0,escapes
+1.2,0.85,0.02,0.0,10002,escapes,151,518,518,518,518,518,518,0,0,escapes
+1.2,0.85,0.02,0.0,10003,escapes,169,523,523,523,523,523,523,0,0,escapes
+1.2,0.85,0.02,0.0,10004,escapes,184,519,519,519,519,519,519,0,0,escapes
+1.2,0.85,0.02,0.0,10005,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.0,10006,escapes,176,515,515,515,515,515,515,0,0,escapes
+1.2,0.85,0.02,0.0,10007,escapes,143,518,518,518,518,518,518,0,0,escapes
+1.2,0.85,0.02,0.0,10008,eliminated,18,0,0,0,0,0,2,0,0,eliminated
+1.2,0.85,0.02,0.0,10009,escapes,167,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.02,0.0,10010,escapes,182,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.02,0.0,10011,escapes,155,516,516,516,516,516,516,0,0,escapes
+1.2,0.85,0.02,0.0,10012,escapes,163,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.02,0.0,10013,escapes,159,524,524,524,524,524,524,0,0,escapes
+1.2,0.85,0.02,0.0,10014,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.0,10015,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.0,10016,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.0,10017,escapes,167,517,517,517,517,517,517,0,0,escapes
+1.2,0.85,0.02,0.0,10018,escapes,176,519,519,519,519,519,519,0,0,escapes
+1.2,0.85,0.02,0.0,10019,eliminated,16,0,0,0,0,0,3,0,0,eliminated
+1.2,0.85,0.02,0.0,10020,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.01,10001,escapes,152,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.02,0.01,10002,escapes,137,520,520,520,520,520,520,0,0,escapes
+1.2,0.85,0.02,0.01,10003,escapes,163,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.02,0.01,10004,escapes,145,514,514,514,514,514,514,0,0,escapes
+1.2,0.85,0.02,0.01,10005,escapes,149,518,518,518,518,518,518,0,0,escapes
+1.2,0.85,0.02,0.01,10006,escapes,163,516,516,516,516,516,516,0,0,escapes
+1.2,0.85,0.02,0.01,10007,escapes,148,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.02,0.01,10008,escapes,157,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.02,0.01,10009,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.01,10010,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.01,10011,eliminated,18,0,0,0,0,0,2,0,0,eliminated
+1.2,0.85,0.02,0.01,10012,escapes,156,518,518,518,518,518,518,0,0,escapes
+1.2,0.85,0.02,0.01,10013,escapes,183,516,516,516,516,516,516,0,0,escapes
+1.2,0.85,0.02,0.01,10014,escapes,148,515,515,515,515,515,515,0,0,escapes
+1.2,0.85,0.02,0.01,10015,escapes,175,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.02,0.01,10016,escapes,134,520,520,520,520,520,520,0,0,escapes
+1.2,0.85,0.02,0.01,10017,escapes,152,514,514,514,514,514,514,0,0,escapes
+1.2,0.85,0.02,0.01,10018,escapes,161,520,520,520,520,520,520,0,0,escapes
+1.2,0.85,0.02,0.01,10019,escapes,151,515,515,515,515,515,515,0,0,escapes
+1.2,0.85,0.02,0.01,10020,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+1.2,0.85,0.02,0.03,10001,escapes,118,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.02,0.03,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.03,10003,escapes,132,515,515,515,515,515,515,0,0,escapes
+1.2,0.85,0.02,0.03,10004,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.03,10005,escapes,137,518,518,518,518,518,518,0,0,escapes
+1.2,0.85,0.02,0.03,10006,escapes,127,518,518,518,518,518,518,0,0,escapes
+1.2,0.85,0.02,0.03,10007,escapes,122,514,514,514,514,514,514,0,0,escapes
+1.2,0.85,0.02,0.03,10008,escapes,129,515,515,515,515,515,515,0,0,escapes
+1.2,0.85,0.02,0.03,10009,escapes,128,521,521,521,521,521,521,0,0,escapes
+1.2,0.85,0.02,0.03,10010,escapes,136,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.02,0.03,10011,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.03,10012,escapes,130,514,514,514,514,514,514,0,0,escapes
+1.2,0.85,0.02,0.03,10013,escapes,134,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.02,0.03,10014,escapes,116,514,514,514,514,514,514,0,0,escapes
+1.2,0.85,0.02,0.03,10015,escapes,125,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.02,0.03,10016,escapes,146,518,518,518,518,518,518,0,0,escapes
+1.2,0.85,0.02,0.03,10017,escapes,133,518,518,518,518,518,518,0,0,escapes
+1.2,0.85,0.02,0.03,10018,escapes,140,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.02,0.03,10019,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.03,10020,escapes,131,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.02,0.06,10001,escapes,109,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.02,0.06,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.06,10003,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.06,10004,escapes,104,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.02,0.06,10005,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.06,10006,escapes,114,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.02,0.06,10007,escapes,113,517,517,517,517,517,517,0,0,escapes
+1.2,0.85,0.02,0.06,10008,escapes,98,518,518,518,518,518,518,0,0,escapes
+1.2,0.85,0.02,0.06,10009,escapes,94,529,529,529,529,529,529,0,0,escapes
+1.2,0.85,0.02,0.06,10010,escapes,94,519,519,519,519,519,519,0,0,escapes
+1.2,0.85,0.02,0.06,10011,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.06,10012,escapes,86,515,515,515,515,515,515,0,0,escapes
+1.2,0.85,0.02,0.06,10013,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.06,10014,escapes,89,519,519,519,519,519,519,0,0,escapes
+1.2,0.85,0.02,0.06,10015,escapes,102,517,517,517,517,517,517,0,0,escapes
+1.2,0.85,0.02,0.06,10016,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.06,10017,escapes,86,523,523,523,523,523,523,0,0,escapes
+1.2,0.85,0.02,0.06,10018,eliminated,8,0,0,0,0,0,2,0,0,eliminated
+1.2,0.85,0.02,0.06,10019,escapes,102,515,515,515,515,515,515,0,0,escapes
+1.2,0.85,0.02,0.06,10020,escapes,102,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.02,0.1,10001,escapes,80,516,516,516,516,516,516,0,0,escapes
+1.2,0.85,0.02,0.1,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.1,10003,escapes,91,518,518,518,518,518,518,0,0,escapes
+1.2,0.85,0.02,0.1,10004,escapes,67,514,514,514,514,514,514,0,0,escapes
+1.2,0.85,0.02,0.1,10005,escapes,73,530,530,530,530,530,530,0,0,escapes
+1.2,0.85,0.02,0.1,10006,escapes,83,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.02,0.1,10007,escapes,70,523,523,523,523,523,523,0,0,escapes
+1.2,0.85,0.02,0.1,10008,escapes,70,518,518,518,518,518,518,0,0,escapes
+1.2,0.85,0.02,0.1,10009,escapes,80,526,526,526,526,526,526,0,0,escapes
+1.2,0.85,0.02,0.1,10010,escapes,94,526,526,526,526,526,526,0,0,escapes
+1.2,0.85,0.02,0.1,10011,escapes,68,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.02,0.1,10012,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.1,10013,escapes,77,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.02,0.1,10014,escapes,77,521,521,521,521,521,521,0,0,escapes
+1.2,0.85,0.02,0.1,10015,escapes,71,514,514,514,514,514,514,0,0,escapes
+1.2,0.85,0.02,0.1,10016,escapes,88,522,522,522,522,522,522,0,0,escapes
+1.2,0.85,0.02,0.1,10017,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.1,10018,escapes,89,517,517,517,517,517,517,0,0,escapes
+1.2,0.85,0.02,0.1,10019,eliminated,2,0,0,0,0,0,2,0,0,eliminated
+1.2,0.85,0.02,0.1,10020,escapes,80,514,514,514,514,514,514,0,0,escapes
+1.2,0.85,0.02,0.15,10001,escapes,51,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.02,0.15,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.15,10003,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.15,10004,escapes,65,535,535,535,535,535,535,0,0,escapes
+1.2,0.85,0.02,0.15,10005,escapes,58,534,534,534,534,534,534,0,0,escapes
+1.2,0.85,0.02,0.15,10006,escapes,62,518,518,518,518,518,518,0,0,escapes
+1.2,0.85,0.02,0.15,10007,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.15,10008,escapes,51,522,522,522,522,522,522,0,0,escapes
+1.2,0.85,0.02,0.15,10009,escapes,60,527,527,527,527,527,527,0,0,escapes
+1.2,0.85,0.02,0.15,10010,escapes,59,517,517,517,517,517,517,0,0,escapes
+1.2,0.85,0.02,0.15,10011,escapes,65,529,529,529,529,529,529,0,0,escapes
+1.2,0.85,0.02,0.15,10012,escapes,66,523,523,523,523,523,523,0,0,escapes
+1.2,0.85,0.02,0.15,10013,escapes,53,521,521,521,521,521,521,0,0,escapes
+1.2,0.85,0.02,0.15,10014,escapes,66,544,544,544,544,544,544,0,0,escapes
+1.2,0.85,0.02,0.15,10015,escapes,58,525,525,525,525,525,525,0,0,escapes
+1.2,0.85,0.02,0.15,10016,eliminated,8,0,0,0,0,0,2,0,0,eliminated
+1.2,0.85,0.02,0.15,10017,escapes,56,526,526,526,526,526,526,0,0,escapes
+1.2,0.85,0.02,0.15,10018,eliminated,6,0,0,0,0,0,3,0,0,eliminated
+1.2,0.85,0.02,0.15,10019,escapes,62,519,519,519,519,519,519,0,0,escapes
+1.2,0.85,0.02,0.15,10020,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.02,0.2,10001,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10002,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10003,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10004,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10005,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10006,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10007,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10008,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10009,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10010,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10011,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10012,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10013,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10014,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10015,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10016,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10017,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10018,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10019,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.02,0.2,10020,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.0,10001,escapes,175,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.06,0.0,10002,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.0,10003,escapes,192,519,519,519,519,519,519,0,0,escapes
+1.2,0.85,0.06,0.0,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.0,10005,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.0,10006,escapes,227,515,515,515,515,515,515,0,0,escapes
+1.2,0.85,0.06,0.0,10007,escapes,246,514,514,514,514,514,514,0,0,escapes
+1.2,0.85,0.06,0.0,10008,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+1.2,0.85,0.06,0.0,10009,escapes,198,520,520,520,520,520,520,0,0,escapes
+1.2,0.85,0.06,0.0,10010,escapes,206,514,514,514,514,514,514,0,0,escapes
+1.2,0.85,0.06,0.0,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.0,10012,escapes,190,522,522,522,522,522,522,0,0,escapes
+1.2,0.85,0.06,0.0,10013,escapes,195,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.06,0.0,10014,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.0,10015,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.0,10016,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.0,10017,escapes,181,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.06,0.0,10018,escapes,202,519,519,519,519,519,519,0,0,escapes
+1.2,0.85,0.06,0.0,10019,eliminated,16,0,0,0,0,0,3,0,0,eliminated
+1.2,0.85,0.06,0.0,10020,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.01,10001,escapes,164,514,514,514,514,514,514,0,0,escapes
+1.2,0.85,0.06,0.01,10002,escapes,159,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.06,0.01,10003,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.01,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.01,10005,escapes,167,522,522,522,522,522,522,0,0,escapes
+1.2,0.85,0.06,0.01,10006,escapes,182,522,522,522,522,522,522,0,0,escapes
+1.2,0.85,0.06,0.01,10007,escapes,172,516,516,516,516,516,516,0,0,escapes
+1.2,0.85,0.06,0.01,10008,escapes,166,514,514,514,514,514,514,0,0,escapes
+1.2,0.85,0.06,0.01,10009,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.01,10010,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.01,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.01,10012,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.01,10013,escapes,206,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.06,0.01,10014,escapes,160,516,516,516,516,516,516,0,0,escapes
+1.2,0.85,0.06,0.01,10015,escapes,182,520,520,520,520,520,520,0,0,escapes
+1.2,0.85,0.06,0.01,10016,escapes,173,519,519,519,519,519,519,0,0,escapes
+1.2,0.85,0.06,0.01,10017,escapes,178,515,515,515,515,515,515,0,0,escapes
+1.2,0.85,0.06,0.01,10018,escapes,139,521,521,521,521,521,521,0,0,escapes
+1.2,0.85,0.06,0.01,10019,eliminated,19,0,0,0,0,0,3,0,0,eliminated
+1.2,0.85,0.06,0.01,10020,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.03,10001,escapes,133,526,526,526,526,526,526,0,0,escapes
+1.2,0.85,0.06,0.03,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.03,10003,escapes,156,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.06,0.03,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.03,10005,escapes,129,517,517,517,517,517,517,0,0,escapes
+1.2,0.85,0.06,0.03,10006,escapes,131,521,521,521,521,521,521,0,0,escapes
+1.2,0.85,0.06,0.03,10007,escapes,141,521,521,521,521,521,521,0,0,escapes
+1.2,0.85,0.06,0.03,10008,escapes,135,522,522,522,522,522,522,0,0,escapes
+1.2,0.85,0.06,0.03,10009,eliminated,19,0,0,0,0,0,4,0,0,eliminated
+1.2,0.85,0.06,0.03,10010,escapes,136,515,515,515,515,515,515,0,0,escapes
+1.2,0.85,0.06,0.03,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.03,10012,escapes,176,523,523,523,523,523,523,0,0,escapes
+1.2,0.85,0.06,0.03,10013,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+1.2,0.85,0.06,0.03,10014,escapes,155,521,521,521,521,521,521,0,0,escapes
+1.2,0.85,0.06,0.03,10015,escapes,133,517,517,517,517,517,517,0,0,escapes
+1.2,0.85,0.06,0.03,10016,escapes,153,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.06,0.03,10017,escapes,140,519,519,519,519,519,519,0,0,escapes
+1.2,0.85,0.06,0.03,10018,escapes,179,526,526,526,526,526,526,0,0,escapes
+1.2,0.85,0.06,0.03,10019,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.03,10020,escapes,138,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.06,0.06,10001,escapes,104,525,525,525,525,525,525,0,0,escapes
+1.2,0.85,0.06,0.06,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.06,10003,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.06,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.06,10005,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.06,10006,escapes,119,526,526,526,526,526,526,0,0,escapes
+1.2,0.85,0.06,0.06,10007,escapes,116,530,530,530,530,530,530,0,0,escapes
+1.2,0.85,0.06,0.06,10008,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.06,10009,escapes,111,515,515,515,515,515,515,0,0,escapes
+1.2,0.85,0.06,0.06,10010,escapes,108,521,521,521,521,521,521,0,0,escapes
+1.2,0.85,0.06,0.06,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.06,10012,escapes,100,520,520,520,520,520,520,0,0,escapes
+1.2,0.85,0.06,0.06,10013,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.06,10014,eliminated,11,0,0,0,0,0,4,0,0,eliminated
+1.2,0.85,0.06,0.06,10015,escapes,115,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.06,0.06,10016,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.06,10017,escapes,108,519,519,519,519,519,519,0,0,escapes
+1.2,0.85,0.06,0.06,10018,eliminated,5,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.06,10019,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.06,10020,escapes,106,518,518,518,518,518,518,0,0,escapes
+1.2,0.85,0.06,0.1,10001,escapes,94,531,531,531,531,531,531,0,0,escapes
+1.2,0.85,0.06,0.1,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.1,10003,escapes,95,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.06,0.1,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.1,10005,escapes,92,521,521,521,521,521,521,0,0,escapes
+1.2,0.85,0.06,0.1,10006,escapes,86,522,522,522,522,522,522,0,0,escapes
+1.2,0.85,0.06,0.1,10007,escapes,82,519,519,519,519,519,519,0,0,escapes
+1.2,0.85,0.06,0.1,10008,escapes,101,517,517,517,517,517,517,0,0,escapes
+1.2,0.85,0.06,0.1,10009,escapes,78,517,517,517,517,517,517,0,0,escapes
+1.2,0.85,0.06,0.1,10010,escapes,82,525,525,525,525,525,525,0,0,escapes
+1.2,0.85,0.06,0.1,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.1,10012,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.1,10013,escapes,93,523,523,523,523,523,523,0,0,escapes
+1.2,0.85,0.06,0.1,10014,escapes,94,522,522,522,522,522,522,0,0,escapes
+1.2,0.85,0.06,0.1,10015,escapes,73,520,520,520,520,520,520,0,0,escapes
+1.2,0.85,0.06,0.1,10016,escapes,88,512,512,512,512,512,512,0,0,escapes
+1.2,0.85,0.06,0.1,10017,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.1,10018,escapes,88,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.06,0.1,10019,eliminated,2,0,0,0,0,0,2,0,0,eliminated
+1.2,0.85,0.06,0.1,10020,escapes,82,520,520,520,520,520,520,0,0,escapes
+1.2,0.85,0.06,0.15,10001,escapes,58,527,527,527,527,527,527,0,0,escapes
+1.2,0.85,0.06,0.15,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.15,10003,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.15,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.15,10005,escapes,57,516,516,516,516,516,516,0,0,escapes
+1.2,0.85,0.06,0.15,10006,eliminated,3,0,0,0,0,0,2,0,0,eliminated
+1.2,0.85,0.06,0.15,10007,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.15,10008,escapes,59,527,527,527,527,527,527,0,0,escapes
+1.2,0.85,0.06,0.15,10009,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.15,10010,escapes,60,530,530,530,530,530,530,0,0,escapes
+1.2,0.85,0.06,0.15,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.15,10012,escapes,65,527,527,527,527,527,527,0,0,escapes
+1.2,0.85,0.06,0.15,10013,escapes,61,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.06,0.15,10014,escapes,59,540,540,540,540,540,540,0,0,escapes
+1.2,0.85,0.06,0.15,10015,escapes,61,519,519,519,519,519,519,0,0,escapes
+1.2,0.85,0.06,0.15,10016,eliminated,7,0,0,0,0,0,2,0,0,eliminated
+1.2,0.85,0.06,0.15,10017,escapes,55,513,513,513,513,513,513,0,0,escapes
+1.2,0.85,0.06,0.15,10018,eliminated,6,0,0,0,0,0,3,0,0,eliminated
+1.2,0.85,0.06,0.15,10019,eliminated,9,0,0,0,0,0,3,0,0,eliminated
+1.2,0.85,0.06,0.15,10020,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.85,0.06,0.2,10001,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10002,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10003,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10004,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10005,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10006,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10007,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10008,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10009,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10010,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10011,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10012,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10013,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10014,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10015,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10016,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10017,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10018,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10019,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.85,0.06,0.2,10020,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.0,10001,escapes,338,392,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.02,0.0,10002,escapes,361,319,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.02,0.0,10003,escapes,327,422,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.02,0.0,10004,eliminated,24,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.0,10005,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.0,10006,escapes,365,334,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.02,0.0,10007,eliminated,10,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.0,10008,eliminated,18,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.02,0.0,10009,eliminated,15,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.0,10010,escapes,350,366,515,515,515,515,515,0,0,escapes
+1.2,0.98,0.02,0.0,10011,escapes,321,455,518,518,518,518,518,0,0,escapes
+1.2,0.98,0.02,0.0,10012,eliminated,19,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.02,0.0,10013,escapes,362,323,514,514,514,514,514,0,0,escapes
+1.2,0.98,0.02,0.0,10014,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.0,10015,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.0,10016,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.0,10017,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.0,10018,escapes,357,313,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.02,0.0,10019,eliminated,16,0,0,0,0,0,3,0,0,eliminated
+1.2,0.98,0.02,0.0,10020,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.01,10001,escapes,310,463,514,514,514,514,514,0,0,escapes
+1.2,0.98,0.02,0.01,10002,escapes,264,513,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.02,0.01,10003,escapes,318,455,519,519,519,519,519,0,0,escapes
+1.2,0.98,0.02,0.01,10004,escapes,367,312,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.02,0.01,10005,eliminated,15,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.02,0.01,10006,eliminated,20,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.01,10007,escapes,431,131,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.02,0.01,10008,escapes,291,512,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.02,0.01,10009,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.01,10010,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.01,10011,eliminated,21,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.01,10012,eliminated,40,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.02,0.01,10013,escapes,319,443,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.02,0.01,10014,escapes,303,503,517,517,517,517,517,0,0,escapes
+1.2,0.98,0.02,0.01,10015,escapes,302,510,518,518,518,518,518,0,0,escapes
+1.2,0.98,0.02,0.01,10016,escapes,287,514,514,514,514,514,514,0,0,escapes
+1.2,0.98,0.02,0.01,10017,escapes,284,514,514,514,514,514,514,0,0,escapes
+1.2,0.98,0.02,0.01,10018,escapes,289,514,514,514,514,514,514,0,0,escapes
+1.2,0.98,0.02,0.01,10019,escapes,380,236,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.02,0.01,10020,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.02,0.03,10001,escapes,182,521,521,521,521,521,521,0,0,escapes
+1.2,0.98,0.02,0.03,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.03,10003,escapes,212,517,517,517,517,517,517,0,0,escapes
+1.2,0.98,0.02,0.03,10004,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.03,10005,escapes,249,517,517,517,517,517,517,0,0,escapes
+1.2,0.98,0.02,0.03,10006,escapes,239,518,518,518,518,518,518,0,0,escapes
+1.2,0.98,0.02,0.03,10007,escapes,197,512,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.02,0.03,10008,eliminated,23,0,0,0,0,0,3,0,0,eliminated
+1.2,0.98,0.02,0.03,10009,escapes,268,513,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.02,0.03,10010,escapes,245,517,517,517,517,517,517,0,0,escapes
+1.2,0.98,0.02,0.03,10011,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.03,10012,eliminated,19,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.02,0.03,10013,escapes,224,520,520,520,520,520,520,0,0,escapes
+1.2,0.98,0.02,0.03,10014,escapes,237,520,520,520,520,520,520,0,0,escapes
+1.2,0.98,0.02,0.03,10015,escapes,178,513,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.02,0.03,10016,escapes,223,512,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.02,0.03,10017,escapes,214,516,516,516,516,516,516,0,0,escapes
+1.2,0.98,0.02,0.03,10018,escapes,255,512,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.02,0.03,10019,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.03,10020,escapes,220,515,515,515,515,515,515,0,0,escapes
+1.2,0.98,0.02,0.06,10001,escapes,151,512,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.02,0.06,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.06,10003,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.06,10004,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.06,10005,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.06,10006,escapes,150,523,523,523,523,523,523,0,0,escapes
+1.2,0.98,0.02,0.06,10007,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.06,10008,escapes,148,514,514,514,514,514,514,0,0,escapes
+1.2,0.98,0.02,0.06,10009,escapes,158,516,516,516,516,516,516,0,0,escapes
+1.2,0.98,0.02,0.06,10010,escapes,153,516,516,516,516,516,516,0,0,escapes
+1.2,0.98,0.02,0.06,10011,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.06,10012,escapes,128,512,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.02,0.06,10013,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.06,10014,escapes,131,518,518,518,518,518,518,0,0,escapes
+1.2,0.98,0.02,0.06,10015,escapes,139,520,520,520,520,520,520,0,0,escapes
+1.2,0.98,0.02,0.06,10016,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.06,10017,escapes,141,521,521,521,521,521,521,0,0,escapes
+1.2,0.98,0.02,0.06,10018,eliminated,8,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.02,0.06,10019,escapes,129,518,518,518,518,518,518,0,0,escapes
+1.2,0.98,0.02,0.06,10020,escapes,140,515,515,515,515,515,515,0,0,escapes
+1.2,0.98,0.02,0.1,10001,escapes,88,513,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.02,0.1,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.1,10003,escapes,123,528,528,528,528,528,528,0,0,escapes
+1.2,0.98,0.02,0.1,10004,escapes,87,525,525,525,525,525,525,0,0,escapes
+1.2,0.98,0.02,0.1,10005,escapes,107,513,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.02,0.1,10006,escapes,109,513,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.02,0.1,10007,escapes,94,514,514,514,514,514,514,0,0,escapes
+1.2,0.98,0.02,0.1,10008,escapes,100,515,515,515,515,515,515,0,0,escapes
+1.2,0.98,0.02,0.1,10009,escapes,94,519,519,519,519,519,519,0,0,escapes
+1.2,0.98,0.02,0.1,10010,escapes,111,515,515,515,515,515,515,0,0,escapes
+1.2,0.98,0.02,0.1,10011,escapes,97,523,523,523,523,523,523,0,0,escapes
+1.2,0.98,0.02,0.1,10012,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.1,10013,escapes,103,519,519,519,519,519,519,0,0,escapes
+1.2,0.98,0.02,0.1,10014,escapes,109,527,527,527,527,527,527,0,0,escapes
+1.2,0.98,0.02,0.1,10015,escapes,89,525,525,525,525,525,525,0,0,escapes
+1.2,0.98,0.02,0.1,10016,escapes,109,516,516,516,516,516,516,0,0,escapes
+1.2,0.98,0.02,0.1,10017,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.1,10018,escapes,89,521,521,521,521,521,521,0,0,escapes
+1.2,0.98,0.02,0.1,10019,eliminated,2,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.02,0.1,10020,escapes,89,514,514,514,514,514,514,0,0,escapes
+1.2,0.98,0.02,0.15,10001,escapes,65,519,519,519,519,519,519,0,0,escapes
+1.2,0.98,0.02,0.15,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.15,10003,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.15,10004,escapes,64,522,522,522,522,522,522,0,0,escapes
+1.2,0.98,0.02,0.15,10005,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.15,10006,escapes,84,519,519,519,519,519,519,0,0,escapes
+1.2,0.98,0.02,0.15,10007,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.15,10008,escapes,60,533,533,533,533,533,533,0,0,escapes
+1.2,0.98,0.02,0.15,10009,escapes,65,531,531,531,531,531,531,0,0,escapes
+1.2,0.98,0.02,0.15,10010,escapes,70,522,522,522,522,522,522,0,0,escapes
+1.2,0.98,0.02,0.15,10011,escapes,83,518,518,518,518,518,518,0,0,escapes
+1.2,0.98,0.02,0.15,10012,escapes,66,516,516,516,516,516,516,0,0,escapes
+1.2,0.98,0.02,0.15,10013,escapes,55,530,530,530,530,530,530,0,0,escapes
+1.2,0.98,0.02,0.15,10014,escapes,78,538,538,538,538,538,538,0,0,escapes
+1.2,0.98,0.02,0.15,10015,escapes,62,512,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.02,0.15,10016,eliminated,8,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.02,0.15,10017,escapes,57,528,528,528,528,528,528,0,0,escapes
+1.2,0.98,0.02,0.15,10018,escapes,74,538,538,538,538,538,538,0,0,escapes
+1.2,0.98,0.02,0.15,10019,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.15,10020,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.02,0.2,10001,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10002,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10003,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10004,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10005,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10006,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10007,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10008,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10009,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10010,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10011,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10012,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10013,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10014,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10015,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10016,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10017,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10018,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10019,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.02,0.2,10020,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.0,10001,escapes,598,96,515,515,515,515,515,0,0,escapes
+1.2,0.98,0.06,0.0,10002,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.0,10003,escapes,506,198,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.06,0.0,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.0,10005,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.0,10006,escapes,426,309,516,516,516,516,516,0,0,escapes
+1.2,0.98,0.06,0.0,10007,eliminated,10,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.0,10008,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.06,0.0,10009,eliminated,15,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.0,10010,escapes,615,80,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.06,0.0,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.0,10012,eliminated,19,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.06,0.0,10013,eliminated,76,0,0,0,0,0,5,0,0,eliminated
+1.2,0.98,0.06,0.0,10014,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.0,10015,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.0,10016,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.0,10017,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.0,10018,eliminated,68,0,0,0,0,0,4,0,0,eliminated
+1.2,0.98,0.06,0.0,10019,eliminated,16,0,0,0,0,0,3,0,0,eliminated
+1.2,0.98,0.06,0.0,10020,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.01,10001,escapes,459,132,514,514,514,514,514,0,0,escapes
+1.2,0.98,0.06,0.01,10002,eliminated,18,0,0,0,0,0,3,0,0,eliminated
+1.2,0.98,0.06,0.01,10003,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.01,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.01,10005,eliminated,15,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.06,0.01,10006,eliminated,20,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.01,10007,escapes,479,133,522,522,522,522,522,0,0,escapes
+1.2,0.98,0.06,0.01,10008,escapes,481,149,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.06,0.01,10009,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.01,10010,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.01,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.01,10012,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.01,10013,eliminated,33,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.06,0.01,10014,eliminated,9,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.01,10015,escapes,353,387,514,514,514,514,514,0,0,escapes
+1.2,0.98,0.06,0.01,10016,eliminated,62,0,0,0,0,0,3,0,0,eliminated
+1.2,0.98,0.06,0.01,10017,escapes,341,377,514,514,514,514,514,0,0,escapes
+1.2,0.98,0.06,0.01,10018,eliminated,12,0,0,0,0,0,5,0,0,eliminated
+1.2,0.98,0.06,0.01,10019,escapes,391,280,516,516,516,516,516,0,0,escapes
+1.2,0.98,0.06,0.01,10020,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.03,10001,eliminated,8,0,0,0,0,0,3,0,0,eliminated
+1.2,0.98,0.06,0.03,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.03,10003,escapes,253,514,514,514,514,514,514,0,0,escapes
+1.2,0.98,0.06,0.03,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.03,10005,escapes,241,525,525,525,525,525,525,0,0,escapes
+1.2,0.98,0.06,0.03,10006,escapes,329,392,515,515,515,515,515,0,0,escapes
+1.2,0.98,0.06,0.03,10007,escapes,234,517,517,517,517,517,517,0,0,escapes
+1.2,0.98,0.06,0.03,10008,eliminated,23,0,0,0,0,0,3,0,0,eliminated
+1.2,0.98,0.06,0.03,10009,escapes,297,512,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.06,0.03,10010,eliminated,33,0,0,0,0,0,3,0,0,eliminated
+1.2,0.98,0.06,0.03,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.03,10012,eliminated,19,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.06,0.03,10013,eliminated,17,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.06,0.03,10014,escapes,246,513,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.06,0.03,10015,escapes,274,517,517,517,517,517,517,0,0,escapes
+1.2,0.98,0.06,0.03,10016,eliminated,26,0,0,0,0,0,3,0,0,eliminated
+1.2,0.98,0.06,0.03,10017,escapes,256,515,515,515,515,515,515,0,0,escapes
+1.2,0.98,0.06,0.03,10018,escapes,245,513,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.06,0.03,10019,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.03,10020,escapes,293,516,516,516,516,516,516,0,0,escapes
+1.2,0.98,0.06,0.06,10001,escapes,189,514,514,514,514,514,514,0,0,escapes
+1.2,0.98,0.06,0.06,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.06,10003,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.06,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.06,10005,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.06,10006,eliminated,34,0,0,0,0,0,4,0,0,eliminated
+1.2,0.98,0.06,0.06,10007,eliminated,8,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.06,10008,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.06,10009,escapes,223,519,519,519,519,519,519,0,0,escapes
+1.2,0.98,0.06,0.06,10010,escapes,150,519,519,519,519,519,519,0,0,escapes
+1.2,0.98,0.06,0.06,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.06,10012,escapes,206,526,526,526,526,526,526,0,0,escapes
+1.2,0.98,0.06,0.06,10013,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.06,10014,eliminated,11,0,0,0,0,0,4,0,0,eliminated
+1.2,0.98,0.06,0.06,10015,escapes,150,519,519,519,519,519,519,0,0,escapes
+1.2,0.98,0.06,0.06,10016,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.06,10017,escapes,187,518,518,518,518,518,518,0,0,escapes
+1.2,0.98,0.06,0.06,10018,eliminated,5,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.06,10019,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.06,10020,eliminated,15,0,0,0,0,0,6,0,0,eliminated
+1.2,0.98,0.06,0.1,10001,escapes,136,517,517,517,517,517,517,0,0,escapes
+1.2,0.98,0.06,0.1,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.1,10003,escapes,130,516,516,516,516,516,516,0,0,escapes
+1.2,0.98,0.06,0.1,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.1,10005,escapes,118,513,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.06,0.1,10006,escapes,106,515,515,515,515,515,515,0,0,escapes
+1.2,0.98,0.06,0.1,10007,escapes,79,513,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.06,0.1,10008,escapes,113,518,518,518,518,518,518,0,0,escapes
+1.2,0.98,0.06,0.1,10009,escapes,96,514,514,514,514,514,514,0,0,escapes
+1.2,0.98,0.06,0.1,10010,escapes,107,516,516,516,516,516,516,0,0,escapes
+1.2,0.98,0.06,0.1,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.1,10012,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.1,10013,escapes,99,516,516,516,516,516,516,0,0,escapes
+1.2,0.98,0.06,0.1,10014,escapes,127,530,530,530,530,530,530,0,0,escapes
+1.2,0.98,0.06,0.1,10015,escapes,120,513,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.06,0.1,10016,escapes,115,513,513,513,513,513,513,0,0,escapes
+1.2,0.98,0.06,0.1,10017,eliminated,7,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.1,10018,escapes,107,512,512,512,512,512,512,0,0,escapes
+1.2,0.98,0.06,0.1,10019,eliminated,2,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.06,0.1,10020,escapes,90,527,527,527,527,527,527,0,0,escapes
+1.2,0.98,0.06,0.15,10001,eliminated,18,0,0,0,0,0,5,0,0,eliminated
+1.2,0.98,0.06,0.15,10002,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.15,10003,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.15,10004,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.15,10005,eliminated,3,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.15,10006,eliminated,3,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.06,0.15,10007,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.15,10008,escapes,61,517,517,517,517,517,517,0,0,escapes
+1.2,0.98,0.06,0.15,10009,eliminated,2,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.15,10010,escapes,79,525,525,525,525,525,525,0,0,escapes
+1.2,0.98,0.06,0.15,10011,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.15,10012,escapes,73,525,525,525,525,525,525,0,0,escapes
+1.2,0.98,0.06,0.15,10013,escapes,64,531,531,531,531,531,531,0,0,escapes
+1.2,0.98,0.06,0.15,10014,escapes,69,517,517,517,517,517,517,0,0,escapes
+1.2,0.98,0.06,0.15,10015,escapes,62,537,537,537,537,537,537,0,0,escapes
+1.2,0.98,0.06,0.15,10016,eliminated,7,0,0,0,0,0,2,0,0,eliminated
+1.2,0.98,0.06,0.15,10017,escapes,78,528,528,528,528,528,528,0,0,escapes
+1.2,0.98,0.06,0.15,10018,eliminated,6,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.15,10019,eliminated,4,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.15,10020,eliminated,1,0,0,0,0,0,1,0,0,eliminated
+1.2,0.98,0.06,0.2,10001,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10002,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10003,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10004,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10005,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10006,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10007,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10008,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10009,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10010,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10011,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10012,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10013,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10014,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10015,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10016,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10017,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10018,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10019,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
+1.2,0.98,0.06,0.2,10020,wild-type-collapse region excluded,0,0,0,0,0,0,0,0,0,excluded
