@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home - Mitosis Mischief</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html">Mitosis <span>Mischief</span></a><nav><a href="index.html">Home</a><a href="results.html">Results</a><a href="method.html">Method</a></nav></header>
+<main>
+<h1>A virtual drug screen against lung cancer cells</h1><p>Mitosis Mischief runs CellGemma, a Google DeepMind model that predicts how a human cell's genes respond to a drug, against A549 lung cancer cells. Every compound in the Tahoe-100M library is screened in silico on a private server, around the clock. Each result is a predicted gene-response fingerprint: a hypothesis a real lab could test, not a medical finding.</p><div class="card"><div class="big">3 / 379</div><p>compounds screened so far. Updated 2026-12-03 15:49 UTC.</p></div><h2>Latest results</h2><table><thead><tr><th>Drug</th><th>Mechanism</th><th>Target</th><th>Genes up</th><th>Genes down</th><th>Top up</th><th>Top down</th></tr></thead><tbody>
+<tr><td>5-Fluorouracil</td><td>DNA synthesis/repair inhibitor</td><td>TYMS</td><td class="up">206</td><td class="down">115</td><td class="up">MT2A</td><td class="down">FTH1</td></tr>
+<tr><td>5-Azacytidine</td><td>DNA methyltransferase inhibitor</td><td>DNMT1</td><td class="up">312</td><td class="down">121</td><td class="up">PPP1R15A</td><td class="down">MT-ND1</td></tr>
+<tr><td>Panobinostat</td><td>HDAC inhibitor</td><td>HDAC1, HDAC2, HDAC3, HDAC6, HDAC8, HDAC10, HDAC11</td><td class="up">1016</td><td class="down">1015</td><td class="up">HSP90AA1</td><td class="down">SERPINE1</td></tr>
+</tbody></table><p><a href="results.html">See all results</a> &middot; <a href="method.html">How it works</a></p>
+</main>
+<footer>In silico predictions from a research model. Hypotheses, not medical findings or advice. Code and site: AGPL-3.0.</footer>
+</body>
+</html>
