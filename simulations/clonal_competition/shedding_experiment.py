@@ -6,7 +6,7 @@ import sys
 import time
 from typing import Dict, List, Tuple
 
-from .model import EMPTY, MUT, WT, EpithelialLattice, SimulationConfig
+from .model import EpithelialLattice, SimulationConfig
 
 DEFAULT_SEEDS = tuple(10001 + i for i in range(20))
 SWEEP_GAMMAS = (0.85, 0.98)
