@@ -3,25 +3,386 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Searchable, sortable predicted residual gene responses from the A549 in silico compound screen.">
 <title>Results - Mitosis Mischief</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><a class="brand" href="index.html">Mitosis <span>Mischief</span></a><nav><a href="index.html">Home</a><a href="results.html">Results</a><a href="method.html">Method</a></nav></header>
-<main>
-<h1>Screen results</h1><p>Predicted residual gene responses in A549 lung cancer cells at 0.5 uM. Counts are genes the model ranks as changed beyond the dataset-wide average response.</p><input id="q" type="search" placeholder="Search drug, mechanism, target, gene..."><table id="t"><thead><tr><th>Drug</th><th>Mechanism</th><th>Target</th><th>Genes up</th><th>Genes down</th><th>Top up</th><th>Top down</th></tr></thead><tbody>
-<tr><td>5-Azacytidine</td><td>DNA methyltransferase inhibitor</td><td>DNMT1</td><td class="up">312</td><td class="down">121</td><td class="up">PPP1R15A</td><td class="down">MT-ND1</td></tr>
-<tr><td>5-Fluorouracil</td><td>DNA synthesis/repair inhibitor</td><td>TYMS</td><td class="up">206</td><td class="down">115</td><td class="up">MT2A</td><td class="down">FTH1</td></tr>
-<tr><td>Panobinostat</td><td>HDAC inhibitor</td><td>HDAC1, HDAC2, HDAC3, HDAC6, HDAC8, HDAC10, HDAC11</td><td class="up">1016</td><td class="down">1015</td><td class="up">HSP90AA1</td><td class="down">SERPINE1</td></tr>
-</tbody></table><script>
-const q = document.getElementById('q');
-const rows = document.querySelectorAll('#t tbody tr');
-q.addEventListener('input', () => {
-const v = q.value.toLowerCase();
-rows.forEach(r => { r.style.display = r.textContent.toLowerCase().includes(v) ? '' : 'none'; });
-});
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="8.5" cy="12" r="5.5" stroke="currentColor" stroke-width="1.8"/><circle cx="15.5" cy="12" r="5.5" stroke="#4fd18b" stroke-width="1.8"/><circle cx="8.5" cy="12" r="1.7" fill="currentColor"/><circle cx="15.5" cy="12" r="1.7" fill="#4fd18b"/></svg>Mitosis <span>Mischief</span></a><nav class="site-nav" aria-label="Primary"><a href="index.html">Home</a><a href="results.html" aria-current="page">Results</a><a href="method.html">Method</a></nav></div></header>
+<main id="main-content">
+<section class="page-head"><p class="eyebrow">3 of 379 Compounds Screened &middot; Updated 2026-12-03 15:49 UTC</p><h1>Screen results</h1><p class="lead">Predicted residual gene responses in A549 lung cancer cells at 0.5 uM. Click any compound row to inspect full targets and top ranked upregulated or downregulated genes.</p></section><section class="toolbar" aria-label="Filter and sort controls"><div class="toolbar-controls"><div class="search-wrap"><svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg><input id="q" class="control-input" type="search" aria-label="Search compounds, mechanisms, targets, or genes" placeholder="Search drug, target, MOA, gene..."></div><select id="moa-filter" class="control-select" aria-label="Filter by mechanism"><option value="">All mechanisms (3)</option><option value="DNA methyltransferase inhibitor">DNA methyltransferase inhibitor (1)</option><option value="DNA synthesis/repair inhibitor">DNA synthesis/repair inhibitor (1)</option><option value="HDAC inhibitor">HDAC inhibitor (1)</option></select><select id="sort-by" class="control-select" aria-label="Sort results"><option value="drug-asc">Sort: Compound (A-Z)</option><option value="total-desc">Sort: Total genes (high-low)</option><option value="up-desc">Sort: Genes up (high-low)</option><option value="down-desc">Sort: Genes down (high-low)</option><option value="recent">Sort: Most recent</option><option value="moa-asc">Sort: Mechanism (A-Z)</option></select><select id="page-size" class="control-select" aria-label="Rows per page"><option value="25">25 / page</option><option value="50">50 / page</option><option value="100">100 / page</option><option value="all">Show all</option></select></div><div class="toolbar-meta"><div id="result-status" class="status-text" aria-live="polite">Showing 3 compounds</div><div class="toolbar-actions"><button id="reset-filters" type="button" class="btn btn-secondary btn-sm" hidden>Reset filters</button><button id="export-csv" type="button" class="btn btn-secondary btn-sm">Export CSV</button></div></div></section><div class="table-shell"><div class="table-scroll"><table id="results-table"><thead><tr><th class="expand-col"><span class="muted"></span></th><th aria-sort="ascending"><button type="button" class="sort-btn" data-sort="drug">Drug <span class="sort-ind">▲</span></button></th><th aria-sort="none"><button type="button" class="sort-btn" data-sort="moa">Mechanism <span class="sort-ind">↕</span></button></th><th class="hide-sm">Targets</th><th class="num" aria-sort="none"><button type="button" class="sort-btn" data-sort="up">Up <span class="sort-ind">↕</span></button></th><th class="num" aria-sort="none"><button type="button" class="sort-btn" data-sort="down">Down <span class="sort-ind">↕</span></button></th><th class="hide-sm" aria-sort="none"><button type="button" class="sort-btn" data-sort="total">Balance <span class="sort-ind">↕</span></button></th><th>Top Up</th><th>Top Down</th></tr></thead><tbody>
+<tr class="data-row expandable" data-detail-id="detail-0" data-drug="5-Azacytidine" data-moa="DNA methyltransferase inhibitor" data-targets="DNMT1" data-up="312" data-down="121" data-total="433" data-mtime="1700000200.000"><td class="expand-col"><button type="button" class="expand-btn" aria-expanded="false" aria-controls="detail-0" aria-label="Inspect 5-Azacytidine"><span class="chevron" aria-hidden="true">&#9656;</span></button></td><td class="drug-name">5-Azacytidine</td><td class="moa-cell">DNA methyltransferase inhibitor</td><td class="hide-sm"><div class="tag-list"><span class="tag">DNMT1</span></div></td><td class="num num-mono up">312</td><td class="num num-mono down">121</td><td class="hide-sm"><div class="balance-wrap"><div class="balance-nums"><span class="up">+312</span><span class="down">-121</span></div><div class="balance-track" aria-hidden="true"><div class="balance-bar" style="width:21.3%"><span class="balance-up" style="width:72.1%"></span><span class="balance-down" style="width:27.9%"></span></div></div></div></td><td><span class="gene-chip gene-up">+PPP1R15A</span></td><td><span class="gene-chip gene-down">-MT-ND1</span></td></tr>
+<tr class="data-row expandable" data-detail-id="detail-1" data-drug="5-Fluorouracil" data-moa="DNA synthesis/repair inhibitor" data-targets="TYMS" data-up="206" data-down="115" data-total="321" data-mtime="1700000300.000"><td class="expand-col"><button type="button" class="expand-btn" aria-expanded="false" aria-controls="detail-1" aria-label="Inspect 5-Fluorouracil"><span class="chevron" aria-hidden="true">&#9656;</span></button></td><td class="drug-name">5-Fluorouracil</td><td class="moa-cell">DNA synthesis/repair inhibitor</td><td class="hide-sm"><div class="tag-list"><span class="tag">TYMS</span></div></td><td class="num num-mono up">206</td><td class="num num-mono down">115</td><td class="hide-sm"><div class="balance-wrap"><div class="balance-nums"><span class="up">+206</span><span class="down">-115</span></div><div class="balance-track" aria-hidden="true"><div class="balance-bar" style="width:15.8%"><span class="balance-up" style="width:64.2%"></span><span class="balance-down" style="width:35.8%"></span></div></div></div></td><td><span class="gene-chip gene-up">+MT2A</span></td><td><span class="gene-chip gene-down">-FTH1</span></td></tr>
+<tr class="data-row expandable" data-detail-id="detail-2" data-drug="Panobinostat" data-moa="HDAC inhibitor" data-targets="HDAC1, HDAC2, HDAC3, HDAC6, HDAC8, HDAC10, HDAC11" data-up="1016" data-down="1015" data-total="2031" data-mtime="1700000100.000"><td class="expand-col"><button type="button" class="expand-btn" aria-expanded="false" aria-controls="detail-2" aria-label="Inspect Panobinostat"><span class="chevron" aria-hidden="true">&#9656;</span></button></td><td class="drug-name">Panobinostat</td><td class="moa-cell">HDAC inhibitor</td><td class="hide-sm"><div class="tag-list"><span class="tag">HDAC1</span><span class="tag">HDAC2</span><span class="tag">HDAC3</span><span class="tag tag-more" title="HDAC1, HDAC2, HDAC3, HDAC6, HDAC8, HDAC10, HDAC11">+4</span></div></td><td class="num num-mono up">1,016</td><td class="num num-mono down">1,015</td><td class="hide-sm"><div class="balance-wrap"><div class="balance-nums"><span class="up">+1,016</span><span class="down">-1,015</span></div><div class="balance-track" aria-hidden="true"><div class="balance-bar" style="width:100.0%"><span class="balance-up" style="width:50.0%"></span><span class="balance-down" style="width:50.0%"></span></div></div></div></td><td><span class="gene-chip gene-up">+HSP90AA1</span></td><td><span class="gene-chip gene-down">-SERPINE1</span></td></tr>
+</tbody></table><div id="empty-state" class="empty-state" hidden><p>No compounds match your current search or mechanism filter.</p><button id="empty-reset" type="button" class="btn btn-secondary btn-sm">Clear filters</button></div></div><div id="pager" class="pager" hidden><span id="pager-info" class="pager-info">Page 1 of 1</span><div class="pager-btns"><button id="prev-page" type="button" class="btn btn-secondary btn-sm">Previous</button><button id="next-page" type="button" class="btn btn-secondary btn-sm">Next</button></div></div></div><script id="screen-data" type="application/json">{"detail-0":{"u":["PPP1R15A"],"d":["MT-ND1"]},"detail-1":{"u":["MT2A"],"d":["FTH1"]},"detail-2":{"u":["HSP90AA1"],"d":["SERPINE1"]}}</script><script>
+(function(){
+  const table = document.getElementById('results-table');
+  if (!table) return;
+  const tbody = table.querySelector('tbody');
+  const dataEl = document.getElementById('screen-data');
+  const detailsById = dataEl ? JSON.parse(dataEl.textContent || '{}') : {};
+  const searchInput = document.getElementById('q');
+  const moaSelect = document.getElementById('moa-filter');
+  const sortSelect = document.getElementById('sort-by');
+  const pageSizeSelect = document.getElementById('page-size');
+  const statusEl = document.getElementById('result-status');
+  const resetBtn = document.getElementById('reset-filters');
+  const exportBtn = document.getElementById('export-csv');
+  const emptyBox = document.getElementById('empty-state');
+  const emptyResetBtn = document.getElementById('empty-reset');
+  const pager = document.getElementById('pager');
+  const pagerInfo = document.getElementById('pager-info');
+  const prevBtn = document.getElementById('prev-page');
+  const nextBtn = document.getElementById('next-page');
+  const sortButtons = Array.from(table.querySelectorAll('.sort-btn'));
+
+  function fmtInt(n){
+    return Number(n || 0).toLocaleString('en-US');
+  }
+
+  function makeEl(tag, cls, text){
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text !== undefined) el.textContent = text;
+    return el;
+  }
+
+  function buildGeneBox(label, genes, totalCount, direction){
+    const box = makeEl('div', 'detail-gene-box');
+    box.appendChild(makeEl('div', 'detail-label', label));
+    if (genes && genes.length){
+      const cloud = makeEl('div', 'gene-cloud');
+      const prefix = direction === 'up' ? '+' : '-';
+      const cls = direction === 'up' ? 'gene-chip gene-up' : 'gene-chip gene-down';
+      genes.forEach(function(g){
+        cloud.appendChild(makeEl('span', cls, prefix + g));
+      });
+      box.appendChild(cloud);
+    } else {
+      box.appendChild(makeEl('div', 'gene-more-note', 'No ranked genes recorded.'));
+    }
+    const shown = genes ? genes.length : 0;
+    if (totalCount > shown){
+      box.appendChild(makeEl('div', 'gene-more-note', 'Showing top ' + shown + ' of ' + fmtInt(totalCount) + ' ' + label.toLowerCase() + '.'));
+    }
+    return box;
+  }
+
+  function buildDetailRow(item){
+    const tr = makeEl('tr', 'detail-row');
+    tr.id = item.detailId;
+    const td = document.createElement('td');
+    td.colSpan = 9;
+    const panel = makeEl('div', 'detail-panel');
+    const top = makeEl('div', 'detail-top');
+
+    const left = document.createElement('div');
+    left.appendChild(makeEl('div', 'detail-label', 'Targets & Mechanism'));
+    left.appendChild(makeEl('p', 'detail-moa', item.moa || '-'));
+    const targets = item.targets ? item.targets.split(', ').filter(Boolean) : [];
+    if (targets.length){
+      const tagList = makeEl('div', 'tag-list');
+      targets.forEach(function(t){ tagList.appendChild(makeEl('span', 'tag', t)); });
+      left.appendChild(tagList);
+    } else {
+      left.appendChild(makeEl('span', 'muted', '-'));
+    }
+    top.appendChild(left);
+
+    const right = document.createElement('div');
+    right.appendChild(makeEl('div', 'detail-label', 'Residual Response Summary'));
+    const stats = makeEl('div', 'detail-stats');
+    const ratio = item.down > 0 ? (item.up / item.down).toFixed(2) + ':1' : '-';
+    [
+      ['Total', fmtInt(item.total), ''],
+      ['Upregulated', fmtInt(item.up), 'up'],
+      ['Downregulated', fmtInt(item.down), 'down'],
+      ['Up / Down', ratio, '']
+    ].forEach(function(pair){
+      const cell = makeEl('div', 'detail-stat-item');
+      cell.appendChild(makeEl('span', pair[2], pair[0]));
+      cell.appendChild(document.createTextNode(pair[1]));
+      stats.appendChild(cell);
+    });
+    right.appendChild(stats);
+    top.appendChild(right);
+    panel.appendChild(top);
+
+    const genesGrid = makeEl('div', 'detail-genes-grid');
+    const rec = detailsById[item.detailId] || { u: [], d: [] };
+    genesGrid.appendChild(buildGeneBox('Upregulated Residual Genes', rec.u || [], item.up, 'up'));
+    genesGrid.appendChild(buildGeneBox('Downregulated Residual Genes', rec.d || [], item.down, 'down'));
+    panel.appendChild(genesGrid);
+
+    td.appendChild(panel);
+    tr.appendChild(td);
+    return tr;
+  }
+
+  const items = Array.from(tbody.querySelectorAll('tr.data-row')).map(function(row){
+    const detailId = row.getAttribute('data-detail-id') || '';
+    const rec = detailsById[detailId] || { u: [], d: [], x: '' };
+    const drug = row.getAttribute('data-drug') || '';
+    const moa = row.getAttribute('data-moa') || '';
+    const targets = row.getAttribute('data-targets') || '';
+    const upGenes = rec.u || [];
+    const downGenes = rec.d || [];
+    return {
+      row: row,
+      detailId: detailId,
+      detail: null,
+      drug: drug,
+      drugLower: drug.toLowerCase(),
+      moa: moa,
+      moaLower: moa.toLowerCase(),
+      targets: targets,
+      up: Number(row.getAttribute('data-up') || 0),
+      down: Number(row.getAttribute('data-down') || 0),
+      total: Number(row.getAttribute('data-total') || 0),
+      mtime: Number(row.getAttribute('data-mtime') || 0),
+      topUp: upGenes[0] || '-',
+      topDown: downGenes[0] || '-',
+      search: (drug + ' ' + moa + ' ' + targets + ' ' + upGenes.join(' ') + ' ' + downGenes.join(' ') + ' ' + (rec.x || '')).toLowerCase()
+    };
+  });
+
+  let currentPage = 1;
+  let lastFiltered = items.slice();
+
+  function setExpanded(item, expanded){
+    const btn = item.row.querySelector('.expand-btn');
+    if (btn) btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+    item.row.classList.toggle('is-open', expanded);
+    if (expanded){
+      if (!item.detail){
+        item.detail = buildDetailRow(item);
+      }
+      if (item.row.nextSibling !== item.detail){
+        item.row.parentNode.insertBefore(item.detail, item.row.nextSibling);
+      }
+      item.detail.hidden = false;
+    } else if (item.detail){
+      item.detail.hidden = true;
+    }
+  }
+
+  items.forEach(function(item){
+    item.row.addEventListener('click', function(ev){
+      if (ev.target.closest('a')) return;
+      const isOpen = item.row.classList.contains('is-open');
+      setExpanded(item, !isOpen);
+    });
+  });
+
+  function compareItems(a, b, mode){
+    if (mode === 'total-desc') return (b.total - a.total) || a.drugLower.localeCompare(b.drugLower);
+    if (mode === 'up-desc') return (b.up - a.up) || a.drugLower.localeCompare(b.drugLower);
+    if (mode === 'down-desc') return (b.down - a.down) || a.drugLower.localeCompare(b.drugLower);
+    if (mode === 'recent') return (b.mtime - a.mtime) || a.drugLower.localeCompare(b.drugLower);
+    if (mode === 'moa-asc') return a.moaLower.localeCompare(b.moaLower) || a.drugLower.localeCompare(b.drugLower);
+    if (mode === 'drug-desc') return b.drugLower.localeCompare(a.drugLower);
+    if (mode === 'total-asc') return (a.total - b.total) || a.drugLower.localeCompare(b.drugLower);
+    if (mode === 'up-asc') return (a.up - b.up) || a.drugLower.localeCompare(b.drugLower);
+    if (mode === 'down-asc') return (a.down - b.down) || a.drugLower.localeCompare(b.drugLower);
+    if (mode === 'moa-desc') return b.moaLower.localeCompare(a.moaLower) || a.drugLower.localeCompare(b.drugLower);
+    return a.drugLower.localeCompare(b.drugLower);
+  }
+
+  function updateHeaderSortIndicators(mode){
+    const map = {
+      'drug-asc': ['drug', 'ascending'],
+      'drug-desc': ['drug', 'descending'],
+      'moa-asc': ['moa', 'ascending'],
+      'moa-desc': ['moa', 'descending'],
+      'up-desc': ['up', 'descending'],
+      'up-asc': ['up', 'ascending'],
+      'down-desc': ['down', 'descending'],
+      'down-asc': ['down', 'ascending'],
+      'total-desc': ['total', 'descending'],
+      'total-asc': ['total', 'ascending']
+    };
+    const active = map[mode] || ['', 'none'];
+    sortButtons.forEach(function(btn){
+      const th = btn.closest('th');
+      const key = btn.getAttribute('data-sort');
+      const ind = btn.querySelector('.sort-ind');
+      if (key === active[0]){
+        th.setAttribute('aria-sort', active[1]);
+        if (ind) ind.textContent = active[1] === 'ascending' ? '▲' : '▼';
+      } else {
+        th.setAttribute('aria-sort', 'none');
+        if (ind) ind.textContent = '↕';
+      }
+    });
+  }
+
+  let activeSort = sortSelect ? sortSelect.value : 'drug-asc';
+
+  function render(){
+    const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
+    const tokens = query ? query.split(/\s+/).filter(Boolean) : [];
+    const moaVal = moaSelect ? moaSelect.value : '';
+    const pageSizeRaw = pageSizeSelect ? pageSizeSelect.value : '25';
+    const pageSize = pageSizeRaw === 'all' ? Math.max(items.length, 1) : Number(pageSizeRaw);
+
+    const filtered = items.filter(function(item){
+      if (moaVal && item.moa !== moaVal) return false;
+      for (let i = 0; i < tokens.length; i++){
+        if (item.search.indexOf(tokens[i]) === -1) return false;
+      }
+      return true;
+    });
+
+    filtered.sort(function(a, b){ return compareItems(a, b, activeSort); });
+    lastFiltered = filtered;
+
+    const totalFiltered = filtered.length;
+    const totalPages = Math.max(1, Math.ceil(totalFiltered / pageSize));
+    if (currentPage > totalPages) currentPage = totalPages;
+    const startIdx = (currentPage - 1) * pageSize;
+    const endIdx = Math.min(startIdx + pageSize, totalFiltered);
+    const visibleSet = new Set(filtered.slice(startIdx, endIdx));
+    const filteredSet = new Set(filtered);
+
+    const frag = document.createDocumentFragment();
+    filtered.forEach(function(item){
+      const show = visibleSet.has(item);
+      item.row.hidden = !show;
+      if (!show){
+        setExpanded(item, false);
+      }
+      frag.appendChild(item.row);
+      if (item.detail) frag.appendChild(item.detail);
+    });
+    items.forEach(function(item){
+      if (!filteredSet.has(item)){
+        item.row.hidden = true;
+        setExpanded(item, false);
+        frag.appendChild(item.row);
+        if (item.detail) frag.appendChild(item.detail);
+      }
+    });
+    tbody.appendChild(frag);
+
+    const hasFilters = Boolean(query || moaVal);
+    if (resetBtn) resetBtn.hidden = !hasFilters;
+    if (emptyBox){
+      emptyBox.hidden = totalFiltered !== 0;
+      const msg = emptyBox.querySelector('p');
+      if (msg){
+        msg.textContent = items.length === 0
+          ? 'No screened compounds have been published yet.'
+          : 'No compounds match your current search or mechanism filter.';
+      }
+      if (emptyResetBtn) emptyResetBtn.hidden = !hasFilters;
+    }
+    table.hidden = totalFiltered === 0;
+    if (exportBtn) exportBtn.disabled = totalFiltered === 0;
+
+    if (statusEl){
+      if (items.length === 0){
+        statusEl.textContent = '0 compounds published';
+      } else if (totalFiltered === 0){
+        statusEl.textContent = '0 of ' + items.length + ' compounds match';
+      } else {
+        statusEl.textContent = 'Showing ' + (startIdx + 1) + '–' + endIdx + ' of ' + totalFiltered + ' compounds' + (totalFiltered !== items.length ? ' (filtered from ' + items.length + ')' : '');
+      }
+    }
+
+    if (pager){
+      pager.hidden = totalPages <= 1;
+      if (pagerInfo) pagerInfo.textContent = 'Page ' + currentPage + ' of ' + totalPages;
+      if (prevBtn) prevBtn.disabled = currentPage <= 1;
+      if (nextBtn) nextBtn.disabled = currentPage >= totalPages;
+    }
+
+    updateHeaderSortIndicators(activeSort);
+  }
+
+  function resetAll(){
+    if (searchInput) searchInput.value = '';
+    if (moaSelect) moaSelect.value = '';
+    currentPage = 1;
+    render();
+    if (searchInput) searchInput.focus();
+  }
+
+  if (searchInput) searchInput.addEventListener('input', function(){ currentPage = 1; render(); });
+  if (moaSelect) moaSelect.addEventListener('change', function(){ currentPage = 1; render(); });
+  if (sortSelect) sortSelect.addEventListener('change', function(){ activeSort = sortSelect.value; currentPage = 1; render(); });
+  if (pageSizeSelect) pageSizeSelect.addEventListener('change', function(){ currentPage = 1; render(); });
+  if (resetBtn) resetBtn.addEventListener('click', resetAll);
+  if (emptyResetBtn) emptyResetBtn.addEventListener('click', resetAll);
+  if (prevBtn) prevBtn.addEventListener('click', function(){ if (currentPage > 1){ currentPage -= 1; render(); } });
+  if (nextBtn) nextBtn.addEventListener('click', function(){ currentPage += 1; render(); });
+
+  sortButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      const key = btn.getAttribute('data-sort');
+      const defaults = { drug: 'drug-asc', moa: 'moa-asc', up: 'up-desc', down: 'down-desc', total: 'total-desc' };
+      const flips = {
+        'drug-asc': 'drug-desc',
+        'drug-desc': 'drug-asc',
+        'moa-asc': 'moa-desc',
+        'moa-desc': 'moa-asc',
+        'up-desc': 'up-asc',
+        'up-asc': 'up-desc',
+        'down-desc': 'down-asc',
+        'down-asc': 'down-desc',
+        'total-desc': 'total-asc',
+        'total-asc': 'total-desc'
+      };
+      if (activeSort.indexOf(key + '-') === 0){
+        activeSort = flips[activeSort] || defaults[key];
+      } else {
+        activeSort = defaults[key] || 'drug-asc';
+      }
+      if (sortSelect){
+        const hasOpt = Array.from(sortSelect.options).some(function(o){ return o.value === activeSort; });
+        if (hasOpt) sortSelect.value = activeSort;
+      }
+      currentPage = 1;
+      render();
+    });
+  });
+
+  function csvCell(val){
+    const s = String(val == null ? '' : val);
+    return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+  }
+
+  if (exportBtn){
+    exportBtn.addEventListener('click', function(){
+      const lines = ['drug,mechanism,targets,genes_up,genes_down,total_genes,top_up,top_down'];
+      lastFiltered.forEach(function(item){
+        lines.push([
+          item.drug,
+          item.moa,
+          item.targets,
+          item.up,
+          item.down,
+          item.total,
+          item.topUp,
+          item.topDown
+        ].map(csvCell).join(','));
+      });
+      const blob = new Blob([lines.join('\n') + '\n'], { type: 'text/csv;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'mitosis-mischief-screen-results.csv';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    });
+  }
+
+  render();
+})();
 </script>
 </main>
-<footer>In silico predictions from a research model. Hypotheses, not medical findings or advice. Code and site: AGPL-3.0.</footer>
+<footer class="site-footer"><div class="footer-inner"><p class="footer-disclaimer">In silico predictions from a computational research model. Hypotheses for laboratory follow-up, not experimental measurements, clinical findings, or medical advice.</p><div class="footer-meta"><span>Mitosis Mischief</span><span>&middot;</span><span>AGPL-3.0</span><span>&middot;</span><a href="results.html">Results</a><a href="method.html">Method</a></div></div></footer>
 </body>
 </html>
