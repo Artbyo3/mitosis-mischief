@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Results - Mitosis Mischief</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html">Mitosis <span>Mischief</span></a><nav><a href="index.html">Home</a><a href="results.html">Results</a><a href="method.html">Method</a></nav></header>
+<main>
+<h1>Screen results</h1><p>Predicted residual gene responses in A549 lung cancer cells at 0.5 uM. Counts are genes the model ranks as changed beyond the dataset-wide average response.</p><input id="q" type="search" placeholder="Search drug, mechanism, target, gene..."><table id="t"><thead><tr><th>Drug</th><th>Mechanism</th><th>Target</th><th>Genes up</th><th>Genes down</th><th>Top up</th><th>Top down</th></tr></thead><tbody>
+<tr><td>5-Azacytidine</td><td>DNA methyltransferase inhibitor</td><td>DNMT1</td><td class="up">312</td><td class="down">121</td><td class="up">PPP1R15A</td><td class="down">MT-ND1</td></tr>
+<tr><td>5-Fluorouracil</td><td>DNA synthesis/repair inhibitor</td><td>TYMS</td><td class="up">206</td><td class="down">115</td><td class="up">MT2A</td><td class="down">FTH1</td></tr>
+<tr><td>Panobinostat</td><td>HDAC inhibitor</td><td>HDAC1, HDAC2, HDAC3, HDAC6, HDAC8, HDAC10, HDAC11</td><td class="up">1016</td><td class="down">1015</td><td class="up">HSP90AA1</td><td class="down">SERPINE1</td></tr>
+</tbody></table><script>
+const q = document.getElementById('q');
+const rows = document.querySelectorAll('#t tbody tr');
+q.addEventListener('input', () => {
+const v = q.value.toLowerCase();
+rows.forEach(r => { r.style.display = r.textContent.toLowerCase().includes(v) ? '' : 'none'; });
+});
+</script>
+</main>
+<footer>In silico predictions from a research model. Hypotheses, not medical findings or advice. Code and site: AGPL-3.0.</footer>
+</body>
+</html>
