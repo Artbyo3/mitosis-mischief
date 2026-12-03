@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Method - Mitosis Mischief</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html">Mitosis <span>Mischief</span></a><nav><a href="index.html">Home</a><a href="results.html">Results</a><a href="method.html">Method</a></nav></header>
+<main>
+<h1>Method</h1><h2>The model</h2><p>CellGemma (Google DeepMind, built on Gemma 4 E4B, Apache 2.0) predicts the residual gene response of a single cell to a perturbation, relative to a dataset-wide mean-shift baseline. A dataset-specific expression decoder (stage 2) can then convert the ranked gene list into continuous expression changes.</p><h2>The screen</h2><p>Compounds: the 379-drug Tahoe-100M metadata library (names, targets, mechanisms, chemical structures). Context: A549 lung cancer cells, control expression from the model's published control sample. Conditions: 0.5 uM, temperature 0.7, seed 42, served locally as a Q6_K GGUF through llama.cpp. Human-approved drugs are screened first.</p><h2>Validation gate</h2><p>Before the screen ran, the local build had to reproduce two published example tasks and match the model run in Google's own software stack on the original weights, gene sign by gene sign. Panobinostat: 148 of 148 shared genes agreed. MYC knockdown in K562: 126 of 126 agreed. Only then did unattended screening start.</p><h2>Limits</h2><p>These are computational predictions from one model, in one cell line, at one dose. They rank hypotheses for laboratory follow-up. They are not measurements, not evidence of clinical effect, and not medical advice.</p><p class="small">Primary sources: the CellGemma model card (Hugging Face, google/cellgemma-e4b) and the Tahoe-100M dataset (tahoebio/Tahoe-100M).</p>
+</main>
+<footer>In silico predictions from a research model. Hypotheses, not medical findings or advice. Code and site: AGPL-3.0.</footer>
+</body>
+</html>
